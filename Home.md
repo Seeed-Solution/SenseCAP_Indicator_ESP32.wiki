@@ -4,5 +4,12 @@ The device comes two Grove interfaces, which supports ADC and I2C transmission p
 
 Resources
 ---
-- ESP-IDF Using
-- ESP32S3
+### Development
+- [ESP-IDF](https://www.espressif.com/en/products/sdks/esp-idf)
+  - [Getting Started with ESP-IDF](https://docs.espressif.com/projects/esp-idf/en/latest/esp32/get-started)
+- [ESP32-S3](https://www.espressif.com/en/products/socs/esp32-s3)
+
+### Application
+- [Introducing ChatGPT](https://openai.com/blog/chatgpt)
+  - [InstructGPT](https://openai.com/research/instruction-following)
+- [Home Assistant Installation](https://www.home-assistant.io/installation/)
