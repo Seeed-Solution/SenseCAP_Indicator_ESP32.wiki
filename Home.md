@@ -13,3 +13,6 @@ Resources
 - [Introducing ChatGPT](https://openai.com/blog/chatgpt)
   - [InstructGPT](https://openai.com/research/instruction-following)
 - [Home Assistant Installation](https://www.home-assistant.io/installation/)
+
+## Q/A
+Check the [Q/A Disscusions](https://github.com/Seeed-Solution/SenseCAP_Indicator_ESP32/discussions?discussions_q=)
